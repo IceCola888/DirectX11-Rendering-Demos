@@ -11,7 +11,7 @@
 
 1. `FluidSimulation_OIT/FluidSimulation_OIT.sln` を Visual Studio で開きます
 2. `Release x64`を選択します
-3. 実行したいプロジェクトを右クリックしますを右クリックします
+3. 実行したいプロジェクトを右クリックします
 4. `スタートアップ プロジェクトに設定` を選択します
 5. 実行して動作を確認します
 
