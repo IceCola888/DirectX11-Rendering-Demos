@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="DirectX11">
+      <UniqueIdentifier>{0779ad51-1cee-4cf4-bc9f-25a2a2e554e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\Timer">
+      <UniqueIdentifier>{9b27d7ac-dd2f-4601-a5de-b1f3c5e9826c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\Buffer">
+      <UniqueIdentifier>{e590b8c3-0071-4370-a125-ccee18f64741}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\Camera">
+      <UniqueIdentifier>{feeefac0-be34-4fd1-b9ec-8fa74782edf2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\Debug">
+      <UniqueIdentifier>{41426b7b-9b2b-491b-85c0-88061264f81d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\Effect">
+      <UniqueIdentifier>{73c8e48c-1d8b-419d-8acb-de825b9dc3f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\Material">
+      <UniqueIdentifier>{e30989f1-a6e3-4cc0-ab40-749cb6dee7bb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\Mesh">
+      <UniqueIdentifier>{3deb4c12-294b-4345-af80-996798e26c33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\RenderStates">
+      <UniqueIdentifier>{338c7d72-d392-40f3-ab1a-09ac73e11875}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\Texutres">
+      <UniqueIdentifier>{a44005e8-64a2-4c30-8bd0-2aca45caee87}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\Vertices">
+      <UniqueIdentifier>{1bda6587-3057-439b-8a40-270b841925d9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="DirectX11\Utils">
+      <UniqueIdentifier>{4a3cf0e6-07ff-4298-9b76-e77d9c94bd19}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="EffectHelper.h">
+      <Filter>DirectX11\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="IEffect.h">
+      <Filter>DirectX11\Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="CpuTimer.h">
+      <Filter>DirectX11\Timer</Filter>
+    </ClInclude>
+    <ClInclude Include="GpuTimer.h">
+      <Filter>DirectX11\Timer</Filter>
+    </ClInclude>
+    <ClInclude Include="TextureManager.h">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClInclude>
+    <ClInclude Include="Texture2D.h">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClInclude>
+    <ClInclude Include="stb_image.h">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClInclude>
+    <ClInclude Include="WICTextureLoader11.h">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClInclude>
+    <ClInclude Include="DDSTextureLoader11.h">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClInclude>
+    <ClInclude Include="Vertex.h">
+      <Filter>DirectX11\Vertices</Filter>
+    </ClInclude>
+    <ClInclude Include="Buffer.h">
+      <Filter>DirectX11\Buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="Camera.h">
+      <Filter>DirectX11\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="CameraController.h">
+      <Filter>DirectX11\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="Transform.h">
+      <Filter>DirectX11\Camera</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugLayer.h">
+      <Filter>DirectX11\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="DXTrace.h">
+      <Filter>DirectX11\Debug</Filter>
+    </ClInclude>
+    <ClInclude Include="Material.h">
+      <Filter>DirectX11\Material</Filter>
+    </ClInclude>
+    <ClInclude Include="Collision.h">
+      <Filter>DirectX11\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObject.h">
+      <Filter>DirectX11\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="Geometry.h">
+      <Filter>DirectX11\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="ModelManager.h">
+      <Filter>DirectX11\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="MeshData.h">
+      <Filter>DirectX11\Mesh</Filter>
+    </ClInclude>
+    <ClInclude Include="RenderStates.h">
+      <Filter>DirectX11\RenderStates</Filter>
+    </ClInclude>
+    <ClInclude Include="ScreenGrab11.h">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClInclude>
+    <ClInclude Include="D3DFormat.h">
+      <Filter>DirectX11\Vertices</Filter>
+    </ClInclude>
+    <ClInclude Include="d3dApp.h">
+      <Filter>DirectX11\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="ImGuiLog.h">
+      <Filter>DirectX11\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="LightHelper.h">
+      <Filter>DirectX11\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="Property.h">
+      <Filter>DirectX11\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="WinMin.h">
+      <Filter>DirectX11\Utils</Filter>
+    </ClInclude>
+    <ClInclude Include="XUtil.h">
+      <Filter>DirectX11\Utils</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CpuTimer.cpp">
+      <Filter>DirectX11\Timer</Filter>
+    </ClCompile>
+    <ClCompile Include="GpuTimer.cpp">
+      <Filter>DirectX11\Timer</Filter>
+    </ClCompile>
+    <ClCompile Include="TextureManager.cpp">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClCompile>
+    <ClCompile Include="WICTextureLoader11.cpp">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClCompile>
+    <ClCompile Include="Texture2D.cpp">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClCompile>
+    <ClCompile Include="DDSTextureLoader11.cpp">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClCompile>
+    <ClCompile Include="Buffer.cpp">
+      <Filter>DirectX11\Buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="EffectHelper.cpp">
+      <Filter>DirectX11\Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Camera.cpp">
+      <Filter>DirectX11\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="CameraController.cpp">
+      <Filter>DirectX11\Camera</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugLayer.cpp">
+      <Filter>DirectX11\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="DXTrace.cpp">
+      <Filter>DirectX11\Debug</Filter>
+    </ClCompile>
+    <ClCompile Include="Collision.cpp">
+      <Filter>DirectX11\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObject.cpp">
+      <Filter>DirectX11\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="Geometry.cpp">
+      <Filter>DirectX11\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="ModelManager.cpp">
+      <Filter>DirectX11\Mesh</Filter>
+    </ClCompile>
+    <ClCompile Include="RenderStates.cpp">
+      <Filter>DirectX11\RenderStates</Filter>
+    </ClCompile>
+    <ClCompile Include="ScreenGrab11.cpp">
+      <Filter>DirectX11\Texutres</Filter>
+    </ClCompile>
+    <ClCompile Include="d3dApp.cpp">
+      <Filter>DirectX11\Utils</Filter>
+    </ClCompile>
+    <ClCompile Include="ImGuiLog.cpp">
+      <Filter>DirectX11\Utils</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

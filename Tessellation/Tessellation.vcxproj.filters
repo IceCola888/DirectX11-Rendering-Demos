@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Shaders">
+      <UniqueIdentifier>{063dbf44-3489-4422-970c-afeda897c2f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\BezierCurve">
+      <UniqueIdentifier>{05d623c9-34bb-4aa7-baf4-f2da6a089f28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\BezierCurve\Controler">
+      <UniqueIdentifier>{4ca363ff-523b-4ad1-8f28-2a4716c6599c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\BezierSurface">
+      <UniqueIdentifier>{96f14f61-144f-4167-9d68-f8b5fe1857e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Shaders\Square">
+      <UniqueIdentifier>{b28e5451-7722-4d35-8a6c-85d8504dd3b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Source">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="GameApp.h">
+      <Filter>Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Effects.h">
+      <Filter>Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_Point2Square_GS.hlsl">
+      <Filter>Shaders\BezierCurve\Controler</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_Transform_VS.hlsl">
+      <Filter>Shaders\BezierCurve\Controler</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_BezierCurve_DS.hlsl">
+      <Filter>Shaders\BezierCurve</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_Isoline_HS.hlsl">
+      <Filter>Shaders\BezierCurve</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_BezierSurface_DS.hlsl">
+      <Filter>Shaders\BezierSurface</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_BezierSurface_HS.hlsl">
+      <Filter>Shaders\BezierSurface</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_Square_DS.hlsl">
+      <Filter>Shaders\Square</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_Square_HS.hlsl">
+      <Filter>Shaders\Square</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\LightHelper.hlsli">
+      <Filter>Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation.hlsli">
+      <Filter>Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_PS.hlsl">
+      <Filter>Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_Quad_DS.hlsl">
+      <Filter>Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_Quad_Integer_HS.hlsl">
+      <Filter>Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_Triangle_DS.hlsl">
+      <Filter>Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_Triangle_HS.hlsl">
+      <Filter>Shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="Shaders\Tessellation_VS.hlsl">
+      <Filter>Shaders</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="GameApp.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="BasicEffect.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
